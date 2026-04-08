@@ -1,0 +1,146 @@
+<footer>
+    <p>© 2026 Speed Cycle Shop</p><!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - Speed Cycle Shop</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+       
+
+
+
+ nav {
+            background-color: #34495e;
+          
+  text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .container {
+            display: flex;
+            padding: 20px;
+        }
+
+        .location, .form {
+            width: 50%;
+            padding: 20px;
+            background: white;
+            margin: 10px;
+        }
+
+        iframe {
+            width: 100%;
+            height: 250px;
+            border: 0;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+
+        button {
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #34495e;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Contact Us</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="bikes.html">Bicycles</a>
+    <a href="#">Accessories</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <!-- Shop Location -->
+    <div class="location">
+        <h2>Our Shop Location</h2>
+        <p>
+            Speed Cycle Shop,<br>
+            MG Road, Mumbai,<br>
+            Maharashtra, India
+        </p>
+
+       
+ <!-- Google Map -->
+        <iframe 
+            src="https://maps.google.com/maps?q=Mumbai&t=&z=13&ie=UTF8&iwloc=&output=embed">
+        </iframe>
+    </div>
+
+    <!-- Inquiry Form -->
+    <div class="form">
+        <h2>Inquiry Form</h2>
+
+        <form>
+            <label>Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone:</label>
+            <input type="text" placeholder="Enter your phone number">
+
+            <label>Message:</label>
+            <textarea rows="4" placeholder="Write your inquiry here"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+</div>
+
+
+</footer>
+
+</body>
+</html>
